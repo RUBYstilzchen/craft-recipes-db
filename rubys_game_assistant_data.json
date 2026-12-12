@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-12T17:36:54.624Z",
+  "exportedAt": "2026-12-12T21:47:10.144Z",
   "recipes": [],
   "quests": [
     {
@@ -8,8 +8,32 @@
       "title": "To Wet the Whistle",
       "description": "Взяти бутилку самогону у Кефіра та пачку папірос кемел (перші)",
       "coords": "",
-      "reward": "67 репутації, бінти та фізрозчин",
-      "completed": false
+      "reward": "67 репутації, 2 бінта, фізрозчик, 3 пачки набоїв 12 калібра, 5 монет cursed coin",
+      "completed": true
+    },
+    {
+      "number": "2",
+      "title": "Shadows in the Cordon",
+      "description": "Вбити 5 моноліт культистів (з косами)",
+      "coords": "",
+      "reward": "67 репутації, мобільний телефон (КАРТА), 5 cursed монет",
+      "completed": true
+    },
+    {
+      "number": "3",
+      "title": "A Test of Trust",
+      "description": "Знайти пляшку самогону на спавні (хатки в болоті)",
+      "coords": "",
+      "reward": "67 репутації, компас, кольт +3 магазина, 5 монет cursed",
+      "completed": true
+    },
+    {
+      "number": "4",
+      "title": "The Missing Scout",
+      "description": "Піднятись на самий верх мосту, на балку на якій чувак повішався",
+      "coords": "",
+      "reward": "67 репутації, 4 пачки набоїв 45 acp, 5 монет курсед",
+      "completed": true
     }
   ]
 }
