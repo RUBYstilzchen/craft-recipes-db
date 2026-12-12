@@ -1,1 +1,15 @@
-
+{
+  "version": "1.4.0",
+  "exportedAt": "2026-12-12T17:36:54.624Z",
+  "recipes": [],
+  "quests": [
+    {
+      "number": "1",
+      "title": "To Wet the Whistle",
+      "description": "Взяти бутилку самогону у Кефіра та пачку папірос кемел (перші)",
+      "coords": "",
+      "reward": "67 репутації, бінти та фізрозчин",
+      "completed": false
+    }
+  ]
+}
