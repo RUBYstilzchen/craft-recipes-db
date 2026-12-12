@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-12T22:27:18.455Z",
+  "exportedAt": "2026-12-12T23:39:05.546Z",
   "recipes": [],
   "quests": [
     {
@@ -49,6 +49,22 @@
       "description": "Потрогати 2 точки Nothern Farm (catfarm)",
       "coords": "",
       "reward": "балончик для ремонту зброї, скорняк, швейка, 5 монет курсед",
+      "completed": true
+    },
+    {
+      "number": "7",
+      "title": "Kefir's Promise",
+      "description": "Принести 3 рибини (Bream / Лящ)",
+      "coords": "",
+      "reward": "67 репутації, заводська вудка, 5 антірада, 5 монет курсед",
+      "completed": false
+    },
+    {
+      "number": "8",
+      "title": "The Forgotter Farmstead",
+      "description": "Вбити 5 ізломів",
+      "coords": "",
+      "reward": "67 репутації, рад дозиметр + капсула, 5 монет курсед",
       "completed": false
     }
   ]
