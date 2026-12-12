@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-12T21:47:10.144Z",
+  "exportedAt": "2026-12-12T22:27:18.455Z",
   "recipes": [],
   "quests": [
     {
@@ -34,6 +34,22 @@
       "coords": "",
       "reward": "67 репутації, 4 пачки набоїв 45 acp, 5 монет курсед",
       "completed": true
+    },
+    {
+      "number": "5",
+      "title": "Terrot from the Tunnel",
+      "description": "Вбити Турака. В районі моста шляється",
+      "coords": "",
+      "reward": "67 репи, ніж Rustfung, точилка, 5 монет курсед",
+      "completed": true
+    },
+    {
+      "number": "6",
+      "title": "Interrupted Supplies",
+      "description": "Потрогати 2 точки Nothern Farm (catfarm)",
+      "coords": "",
+      "reward": "балончик для ремонту зброї, скорняк, швейка, 5 монет курсед",
+      "completed": false
     }
   ]
 }
