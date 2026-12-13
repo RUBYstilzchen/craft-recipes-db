@@ -1,7 +1,134 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-13T00:59:09.935Z",
-  "recipes": [],
+  "exportedAt": "2026-12-13T16:59:18.420Z",
+  "recipes": [
+    {
+      "id": "1797181156017",
+      "name": "AK-101 [R1]",
+      "ingredients": [
+        {
+          "name": "Weapon Repair Spray",
+          "count": 400
+        },
+        {
+          "name": "Metal Barrel",
+          "count": 2
+        },
+        {
+          "name": "Metall Block",
+          "count": 1
+        },
+        {
+          "name": "Wood Block",
+          "count": 1
+        },
+        {
+          "name": "Trigger",
+          "count": 1
+        },
+        {
+          "name": "Duck Tape",
+          "count": 2
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        },
+        {
+          "name": "Oiler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "1797170431612",
+      "name": "M14 Ranger [R1]",
+      "ingredients": [
+        {
+          "name": "Weapon Repair Spray",
+          "count": 400
+        },
+        {
+          "name": "Riffle Barrel",
+          "count": 2
+        },
+        {
+          "name": "Metall Block",
+          "count": 1
+        },
+        {
+          "name": "Triger",
+          "count": 1
+        },
+        {
+          "name": "Reinforced Tape",
+          "count": 3
+        },
+        {
+          "name": "Box of springs",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        },
+        {
+          "name": "Oiler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "1797168775199",
+      "name": "WARDOG [R1]",
+      "ingredients": [
+        {
+          "name": "Weapon Repair Spray",
+          "count": 400
+        },
+        {
+          "name": "Rifle Barrel",
+          "count": 2
+        },
+        {
+          "name": "Metall Block",
+          "count": 1
+        },
+        {
+          "name": "Triger",
+          "count": 1
+        },
+        {
+          "name": "Newbie Toolkit",
+          "count": 2
+        },
+        {
+          "name": "Drill",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        },
+        {
+          "name": "Oiler",
+          "count": 1
+        }
+      ]
+    }
+  ],
   "quests": [
     {
       "number": "1",
