@@ -1,7 +1,73 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-13T22:54:12.472Z",
+  "exportedAt": "2026-12-13T23:07:25.422Z",
   "recipes": [
+    {
+      "id": "1797202754237",
+      "name": "Abzatz Shotgun 20x76 [R5]",
+      "ingredients": [
+        {
+          "name": "SHROUD",
+          "count": 1
+        },
+        {
+          "name": "Rifle barrel",
+          "count": 6
+        },
+        {
+          "name": "Metall Block",
+          "count": 2
+        },
+        {
+          "name": "Gun oil",
+          "count": 2
+        },
+        {
+          "name": "Tool kit R5",
+          "count": 7
+        },
+        {
+          "name": "Metal pipe",
+          "count": 3
+        },
+        {
+          "name": "Large Gas Canister",
+          "count": 4
+        },
+        {
+          "name": "Stalker Wapon fix kit",
+          "count": 2
+        },
+        {
+          "name": "Monolit Razorfiend Hand",
+          "count": 2
+        },
+        {
+          "name": "Monolit TARK Horn",
+          "count": 2
+        },
+        {
+          "name": "Drill",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        },
+        {
+          "name": "Oiler",
+          "count": 1
+        },
+        {
+          "name": "Soldering iron",
+          "count": 1
+        }
+      ]
+    },
     {
       "id": "1797181156017",
       "name": "AK-101 [R1]",
@@ -291,6 +357,56 @@
       ]
     },
     {
+      "id": "1797202915525",
+      "name": "LEBEDEV (1/2) [R4]",
+      "ingredients": [
+        {
+          "name": "Trigger",
+          "count": 3
+        },
+        {
+          "name": "Sheet metal",
+          "count": 5
+        },
+        {
+          "name": "Soldering iron (дерев'яна ручка)",
+          "count": 4
+        },
+        {
+          "name": "Metall Block",
+          "count": 2
+        },
+        {
+          "name": "Plastic Block",
+          "count": 2
+        },
+        {
+          "name": "Pliers",
+          "count": 4
+        },
+        {
+          "name": "Bolt",
+          "count": 10
+        },
+        {
+          "name": "Stalker Weapon fix kit",
+          "count": 1
+        },
+        {
+          "name": "Drill",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id": "1797170431612",
       "name": "M14 Ranger [R1]",
       "ingredients": [
@@ -441,6 +557,102 @@
       ]
     },
     {
+      "id": "1797203230188",
+      "name": "Scavenger Pride Knife [R3]",
+      "ingredients": [
+        {
+          "name": "Rustfang",
+          "count": 1
+        },
+        {
+          "name": "Tetanus Tooth knife",
+          "count": 1
+        },
+        {
+          "name": "Cobble knife",
+          "count": 1
+        },
+        {
+          "name": "Swamp...ade",
+          "count": 1
+        },
+        {
+          "name": "Sharpening Stone",
+          "count": 30
+        },
+        {
+          "name": "Reinforced Tape",
+          "count": 5
+        },
+        {
+          "name": "Sheet metal",
+          "count": 3
+        },
+        {
+          "name": "Metal angle",
+          "count": 2
+        },
+        {
+          "name": "Tool kit R5",
+          "count": 2
+        },
+        {
+          "name": "Box of parts",
+          "count": 630
+        },
+        {
+          "name": "Anvil",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "1797202577670",
+      "name": "SHROUD [R4]",
+      "ingredients": [
+        {
+          "name": "Duplet Shotgun",
+          "count": 1
+        },
+        {
+          "name": "Weapon Repair Spray",
+          "count": 600
+        },
+        {
+          "name": "Metal pipe",
+          "count": 1
+        },
+        {
+          "name": "Metall Block",
+          "count": 1
+        },
+        {
+          "name": "Trigger",
+          "count": 1
+        },
+        {
+          "name": "Drill",
+          "count": 1
+        },
+        {
+          "name": "Bench Grinder",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id": "1797202092810",
       "name": "Tikhar [R3]",
       "ingredients": [
@@ -582,6 +794,32 @@
         },
         {
           "name": "Oiler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "1797203037147",
+      "name": "Wardog 40rnd Mag",
+      "ingredients": [
+        {
+          "name": "Wardog 40rnd Mag",
+          "count": 1
+        },
+        {
+          "name": "Duct Tape",
+          "count": 50
+        },
+        {
+          "name": "Screwdriver",
+          "count": 1
+        },
+        {
+          "name": "Vise",
+          "count": 1
+        },
+        {
+          "name": "Metal File",
           "count": 1
         }
       ]
