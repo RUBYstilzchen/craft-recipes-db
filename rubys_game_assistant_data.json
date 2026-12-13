@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "exportedAt": "2026-12-12T23:39:05.546Z",
+  "exportedAt": "2026-12-13T00:59:09.935Z",
   "recipes": [],
   "quests": [
     {
@@ -57,7 +57,7 @@
       "description": "Принести 3 рибини (Bream / Лящ)",
       "coords": "",
       "reward": "67 репутації, заводська вудка, 5 антірада, 5 монет курсед",
-      "completed": false
+      "completed": true
     },
     {
       "number": "8",
@@ -65,6 +65,14 @@
       "description": "Вбити 5 ізломів",
       "coords": "",
       "reward": "67 репутації, рад дозиметр + капсула, 5 монет курсед",
+      "completed": true
+    },
+    {
+      "number": "9",
+      "title": "New Foothold",
+      "description": "Принести 2 молотка і 1 плоскогубці (шукай в стешах)",
+      "coords": "",
+      "reward": "Зомбі дробовик, 5 монет курсед",
       "completed": false
     }
   ]
